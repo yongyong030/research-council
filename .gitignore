@@ -1,0 +1,22 @@
+# Secrets — never publish
+.env
+*.key
+**/settings.local.json
+
+# Per-user research records (provenance is personal data, regenerated per project)
+runs/
+catalog.json
+
+# Fetched / generated data
+structures/
+references/*.pdf
+**/*_validation.py.out
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# user RAG config (only the .example is public)
+rc_config.yaml

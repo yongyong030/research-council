@@ -1,0 +1,12 @@
+# rc_config.yaml — copy to rc_config.yaml at your project root and edit.
+# Used by core/scripts/backend/rag_store.py (indexing + search).
+rag:
+  # Server mode (recommended). Start: scripts/qdrant_serve.ps1
+  qdrant_url: "http://127.0.0.1:6333"
+  # ...or embedded (single-locks under concurrent search+ingest; fine for solo use):
+  # qdrant_path: "C:/qdrant_storage"
+
+  embedding_model: "intfloat/multilingual-e5-large-instruct"   # 1024-dim
+  reranker_model:  "Alibaba-NLP/gte-reranker-modernbert-base"  # optional; omit to skip rerank
+  vector_size: 1024
+  collection: "papers_kb"
